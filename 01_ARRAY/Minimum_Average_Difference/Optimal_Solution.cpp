@@ -1,4 +1,6 @@
-class Solution {
+
+
+Add optimal Solution class Solution {
 public:
     int minimumAverageDifference(vector<int>& nums) {
         int n = nums.size(), ans = 0;
