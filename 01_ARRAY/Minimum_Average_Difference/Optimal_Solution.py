@@ -1,3 +1,5 @@
+Optimal Solution 
+
 class Solution:
     def minimumAverageDifference(self, nums: list[int]) -> int:
         n, total = len(nums), sum(nums)
