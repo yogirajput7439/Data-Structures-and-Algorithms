@@ -1,4 +1,5 @@
 // Optimal Solution
+// with O(n) time complexity
 
 class Solution {
 public:
